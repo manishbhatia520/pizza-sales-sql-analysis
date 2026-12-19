@@ -110,7 +110,7 @@ Through this project, I gained hands-on experience in SQL querying, KPI calculat
 
 **ER.Manish**
 
-**Technical Skills:** SQL | Microsoft SQL Server | SSMS | T-SQL | Data Analysis | KPI Analysis
+**Technical Skills:** SQL | Microsoft SQL Server Management | SSMS | T-SQL | Data Analysis | KPI Analysis
 
 ---
 
